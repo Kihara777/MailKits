@@ -10,7 +10,7 @@
     "dev": "wrangler dev"
   },
   "author": "GR",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
     "postal-mime": "^2.7.4"
   }
